@@ -1,18 +1,15 @@
 <p align="center">
   <img src="./banner.svg" alt="Sadu Kesava Kalyan — AI and ML graduate, open to AI engineering roles" width="100%" />
 </p>
-
 <p align="center">
-  <strong>AI &amp; ML Graduate · Python Developer · AI Engineering</strong><br />
+  <strong>AI &amp; ML Graduate · LLM Applications · Conversational AI</strong><br />
   <a href="https://www.linkedin.com/in/kesavakalyan/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://github.com/sadukesavakalyan?tab=repositories">Explore repositories</a>
 </p>
 
 ## About me
 
-I am a 2026 Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning from Chaitanya Bharathi Institute of Technology. I am focused on building practical AI applications, with an interest in retrieval-augmented generation, model evaluation, and dependable Python software.
-
-Previously, I completed a web development internship at Hyniva, working on responsive interfaces, reusable React components, and collaboration in an Agile team.
+I am a 2026 graduate specializing in Artificial Intelligence and Machine Learning from Chaitanya Bharathi Institute of Technology. My portfolio includes document-grounded LLM applications, hybrid retrieval, and a conversational voice-agent prototype. I completed a web development internship at Hyniva, working with responsive web interfaces, reusable React components, and an Agile team.
 
 **Open to entry-level AI Engineer, ML Engineer, Generative AI Developer, and Python Developer roles.**
 
@@ -20,51 +17,26 @@ Previously, I completed a web development internship at Hyniva, working on respo
 
 | Area | Technology and concepts |
 | :--- | :--- |
-| **Programming** | `Python` · `SQL` · `JavaScript` |
-| **AI & ML foundations** | `Machine Learning` · `Generative AI` · `scikit-learn` · `NumPy` · `Pandas` |
-| **Frameworks studied** | `PyTorch` · `TensorFlow` |
-| **AI project stack** | `RAG` · `Embeddings` · `Gemini API` · `ChromaDB` |
-| **Web development** | `HTML` · `CSS` · `React.js` · `Bootstrap` |
-| **Developer workflow** | `Git` · `GitHub` · `Version control` |
+| **Programming** | Python · SQL · JavaScript |
+| **AI & ML foundations** | Machine Learning · Generative AI · NLP · scikit-learn · NumPy · Pandas |
+| **Frameworks studied** | PyTorch · TensorFlow |
+| **AI project technologies** | RAG · Embeddings · ChromaDB · Gemini API · Ollama · Retell AI · FastAPI · SQLite |
+| **Software development** | React.js · HTML · CSS · Bootstrap · Git · GitHub |
 
 ## Selected repositories
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/sadukesavakalyan/document-qa-bot">Document Q&amp;A Bot</a></h3>
-      <p>A documented AI engineering assignment repository for asking questions about PDFs, DOCX and text files using retrieval-augmented generation.</p>
-      <p><code>Python</code> <code>Gemini</code> <code>ChromaDB</code> <code>RAG</code></p>
-      <p><strong>Explore:</strong> document ingestion, embeddings, similarity search and source citations.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/sadukesavakalyan/ai-research-knowledge-assistant">AI Research &amp; Knowledge Assistant</a></h3>
-      <p>A public repository describing an AI-powered research and knowledge assistant using a local retrieval workflow.</p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Ollama</code> <code>ChromaDB</code></p>
-      <p><strong>Explore:</strong> research assistance, natural language processing and retrieval.</p>
-    </td>
-  </tr>
-</table>
+| Project | Highlights | Technology |
+| :--- | :--- | :--- |
+| [AI Research & Knowledge Assistant](https://github.com/sadukesavakalyan/ai-research-knowledge-assistant) | PDF ingestion, semantic and BM25 retrieval, source-grounded Q&A, summarization, document classification and analytics API. | Python, FastAPI, ChromaDB, Ollama, TensorFlow, SQLite |
+| [Conversational AI Voice Agent (Assignment)](https://github.com/sadukesavakalyan/home-credit-lap-voice-agent) | Configurable conversational agent, dynamic prompts, FastAPI/WebRTC demo, transcript export and a 25-scenario test matrix. | Python, Retell AI, FastAPI, WebRTC |
+| [Document Q&A Bot (Assignment)](https://github.com/sadukesavakalyan/document-qa-bot) | Document ingestion, chunking, embeddings, vector search and source citations for PDF, DOCX and TXT files. | Python, Gemini API, ChromaDB |
 
-### AI application workflow
+### Document Q&A workflow
 
 `Documents → Ingestion → Chunking → Embeddings → Retrieval → LLM → Answer + sources`
 
-The document Q&A repository documents this architecture and its limitations, including retrieval quality and handling unsupported document types.
-
-## Learning roadmap
-
-My goals for continued hands-on development:
-
-- [ ] Build an evaluation benchmark for RAG answer quality and citation accuracy.
-- [ ] Create a ticket classification and routing prototype using a public dataset.
-- [ ] Develop a small computer vision inspection prototype with measurable validation results.
-- [ ] Build a read-only natural-language-to-SQL assistant with query validation.
-
-These are planned learning projects, not completed portfolio work.
+The linked repositories contain their implementation details, setup instructions, documented limitations and available tests.
 
 ## Connect
 
-I am interested in opportunities to learn, contribute, and build reliable AI-powered software alongside an engineering team.
-
-**[Connect on LinkedIn](https://www.linkedin.com/in/kesavakalyan/)** · **[View all GitHub repositories](https://github.com/sadukesavakalyan?tab=repositories)**
+[Connect on LinkedIn](https://www.linkedin.com/in/kesavakalyan/) · [View GitHub repositories](https://github.com/sadukesavakalyan?tab=repositories)
