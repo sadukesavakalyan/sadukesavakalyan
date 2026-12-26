@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">Sadu Kesava Kalyan — AI and ML portfolio</title>
+  <desc id="desc">Dark blue technical banner with animated neural network connections.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset="1" stop-color="#122639"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#46e8a6"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#86a7be" stroke-opacity=".09"/></pattern>
+  </defs>
+  <style>
+    .pulse { animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .pulse2 { animation-delay: 1s; }
+    .pulse3 { animation-delay: 2s; }
+    .signal { stroke-dasharray: 14 100; animation: signal 5s linear infinite; }
+    .signal2 { animation-delay: -2s; }
+    .cursor { animation: blink 1.4s steps(2,start) infinite; }
+    @keyframes pulse { 0%,100% { opacity:.48; transform:scale(.86); } 50% {opacity:1; transform:scale(1.15);} }
+    @keyframes signal { to { stroke-dashoffset:-228; } }
+    @keyframes blink { to { visibility:hidden; } }
+    @media(prefers-reduced-motion:reduce) { .pulse,.signal,.cursor { animation:none; } }
+  </style>
+  <rect x="1" y="1" width="998" height="238" rx="18" fill="url(#bg)" stroke="#29465b"/>
+  <rect x="2" y="2" width="996" height="236" rx="17" fill="url(#grid)"/>
+  <rect x="32" y="35" width="46" height="4" rx="2" fill="url(#accent)"/>
+  <text x="32" y="62" fill="#77d4ef" font-family="monospace" font-size="14" letter-spacing="2">AI / ML  ·  SOFTWARE ENGINEERING</text>
+  <text x="32" y="116" fill="#f0f8ff" font-family="Arial, sans-serif" font-size="44" font-weight="700">Sadu Kesava Kalyan</text>
+  <text x="34" y="151" fill="#b6cbdb" font-family="Arial, sans-serif" font-size="19">AI &amp; ML graduate  |  Python  |  Generative AI</text>
+  <rect x="33" y="177" width="311" height="35" rx="8" fill="#122739" stroke="#2d6074"/>
+  <circle cx="51" cy="194" r="4" fill="#46e8a6" class="pulse"/>
+  <text x="64" y="200" fill="#d4f7e7" font-family="monospace" font-size="13">OPEN TO AI ENGINEERING ROLES</text>
+  <rect x="345" y="183" width="4" height="21" fill="#46e8a6" rx="2" class="cursor"/>
+  <g fill="none" stroke="#3d6c8a" stroke-width="1.4">
+    <path d="M680 57L770 45M680 57L770 120M680 120L770 45M680 120L770 120M680 120L770 195M680 183L770 120M680 183L770 195"/>
+    <path d="M770 45L864 78M770 45L864 162M770 120L864 78M770 120L864 162M770 195L864 78M770 195L864 162"/>
+    <path d="M864 78L946 120M864 162L946 120"/>
+  </g>
+  <g stroke="#5ed6e7" stroke-width="2.6" fill="none"><path class="signal" d="M680 57L770 120L864 78L946 120"/><path class="signal signal2" d="M680 183L770 195L864 162L946 120"/></g>
+  <g fill="#12283b" stroke="#71d8ee" stroke-width="2"><circle cx="680" cy="57" r="7"/><circle cx="680" cy="120" r="7"/><circle cx="680" cy="183" r="7"/><circle cx="770" cy="45" r="9"/><circle cx="770" cy="120" r="9"/><circle cx="770" cy="195" r="9"/><circle cx="864" cy="78" r="10"/><circle cx="864" cy="162" r="10"/><circle cx="946" cy="120" r="13"/></g>
+  <g fill="#46e8a6"><circle cx="770" cy="45" r="4" class="pulse"/><circle cx="864" cy="162" r="5" class="pulse pulse2"/><circle cx="946" cy="120" r="6" class="pulse pulse3"/></g>
+</svg>
